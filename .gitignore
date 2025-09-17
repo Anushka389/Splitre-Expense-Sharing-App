@@ -1,0 +1,59 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+#env
+# Deployment used by `npx convex dev`
+CONVEX_DEPLOYMENT=dev:careful-porcupine-738 # team: anushka-shukla, project: splitr-179f9
+
+NEXT_PUBLIC_CONVEX_URL=https://careful-porcupine-738.convex.cloud
+
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=pk_test_aGFwcHktc2xvdGgtNDcuY2xlcmsuYWNjb3VudHMuZGV2JA
+CLERK_SECRET_KEY=sk_test_DnW6pzC3gRkR9KsWfse5C4CNpaAiLmOYqOmwhrJEjs
+NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
+NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
+
+CLERK_JWT_ISSUER_DOMAIN=https://happy-sloth-47.clerk.accounts.dev
+CLERK_JWT_TEMPLATE_ID=convex
+
+RESEND_API_KEY=re_KgVxt5p6_HzFyaZtDw2bn2y1GbYEt5wjG
+
+GEMINI_API_KEY=AIzaSyDCESWv_kEltyqqxTfnh79TEP1fa0MqV2A
